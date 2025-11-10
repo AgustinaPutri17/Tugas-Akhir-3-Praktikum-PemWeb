@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTech - Revolusi Bisnis dengan Solusi AI Modern</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-brain text-white text-xl"></i>
+                    </div>
+                    <span class="ml-2 text-xl font-bold text-gray-800">NexTech</span>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-purple-600 font-medium">Beranda</a>
+                    <a href="#solutions" class="text-gray-600 hover:text-purple-600 font-medium">Solusi</a>
+                    <a href="#industries" class="text-gray-600 hover:text-purple-600 font-medium">Industri</a>
+                    <a href="#pricing" class="text-gray-600 hover:text-purple-600 font-medium">Harga</a>
+                    <a href="#contact" class="text-gray-600 hover:text-purple-600 font-medium">Kontak</a>
+                </nav>
+                
+                <div class="hidden md:flex space-x-4">
+                    <button class="text-gray-600 hover:text-purple-600 font-medium">Masuk</button>
+                    <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition duration-300">
+                        Demo Gratis
+                    </button>
+                </div>
+                
+                <button id="mobile-menu-button" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden py-4 border-t">
+                <a href="#home" class="block py-2 text-gray-600 hover:text-purple-600">Beranda</a>
+                <a href="#solutions" class="block py-2 text-gray-600 hover:text-purple-600">Solusi</a>
+                <a href="#industries" class="block py-2 text-gray-600 hover:text-purple-600">Industri</a>
+                <a href="#pricing" class="block py-2 text-gray-600 hover:text-purple-600">Harga</a>
+                <a href="#contact" class="block py-2 text-gray-600 hover:text-purple-600">Kontak</a>
+                <div class="mt-4 space-y-2">
+                    <button class="w-full text-center py-2 text-gray-600 hover:text-purple-600 border border-gray-300 rounded-lg">Masuk</button>
+                    <button class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition duration-300">
+                        Demo Gratis
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Revolusi Bisnis dengan Solusi AI Modern</h1>
+                    <p class="text-xl mb-8 opacity-90">Teknologi kecerdasan buatan yang dirancang untuk mempercepat inovasi, mengoptimalkan proses bisnis, dan menghadirkan keputusan yang lebih akurat.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <button class="bg-white text-purple-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                            Mulai Sekarang
+                        </button>
+                        <button class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition duration-300 flex items-center justify-center">
+                            <i class="fas fa-play-circle mr-2"></i> Tonton Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 w-full max-w-md">
+                        <div class="bg-white rounded-lg p-4 shadow-lg">
+                            <div class="flex space-x-2 mb-4">
+                                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            </div>
+                            <div class="bg-gray-100 rounded p-4 mb-4">
+                                <div class="text-sm text-gray-800">AI menganalisis data penjualan...</div>
+                                <div class="text-xs text-gray-600 mt-1">Memprediksi tren dengan akurasi 95%</div>
+                            </div>
+                            <div class="bg-purple-100 rounded p-4">
+                                <div class="text-sm text-gray-800">Rekomendasi: Tingkatkan stok produk A sebesar 20%</div>
+                                <div class="text-xs text-purple-600 mt-1">Berdasarkan analisis pola musiman</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Solusi AI Kami</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Platform lengkap dengan berbagai modul AI yang dapat disesuaikan dengan kebutuhan bisnis Anda.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-purple-300 transition duration-300">
+                    <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Analitik Prediktif</h3>
+                    <p class="text-gray-600 mb-4">Prediksi tren pasar dan perilaku pelanggan dengan algoritma machine learning canggih.</p>
+                    <a href="#" class="text-purple-600 font-medium flex items-center">
+                        Pelajari lebih lanjut <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-purple-300 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-robot text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Otomasi Proses</h3>
+                    <p class="text-gray-600 mb-4">Otomatiskan tugas berulang dan alur kerja dengan teknologi RPA dan AI.</p>
+                    <a href="#" class="text-purple-600 font-medium flex items-center">
+                        Pelajari lebih lanjut <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-purple-300 transition duration-300">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-comments text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Chatbot Cerdas</h3>
+                    <p class="text-gray-600 mb-4">Layanan pelanggan 24/7 dengan chatbot yang memahami konteks dan bahasa natural.</p>
+                    <a href="#" class="text-purple-600 font-medium flex items-center">
+                        Pelajari lebih lanjut <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section id="industries" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Solusi untuk Berbagai Industri</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Kami telah membantu perusahaan dari berbagai sektor meningkatkan kinerja bisnis mereka.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-university text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Perbankan & Fintech</h3>
+                    <p class="text-gray-600 text-sm">Deteksi penipuan, analisis risiko, dan personalisasi layanan.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shopping-cart text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Retail & E-commerce</h3>
+                    <p class="text-gray-600 text-sm">Rekomendasi produk, manajemen inventaris, dan analisis perilaku pelanggan.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heartbeat text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Kesehatan</h3>
+                    <p class="text-gray-600 text-sm">Diagnosis bantuan, manajemen rekam medis, dan penelitian obat.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Logistik</h3>
+                    <p class="text-gray-600 text-sm">Optimasi rute, prediksi permintaan, dan manajemen rantai pasok.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Pilihan Paket</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">"Kami menyediakan berbagai paket fleksibel yang dapat disesuaikan dengan kebutuhan perusahaan Anda, termasuk bantuan teknis dan pembaruan".</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white border border-gray-200 rounded-xl p-8 hover:border-purple-500 transition duration-300">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Starter</h3>
+                        <div class="flex justify-center items-baseline">
+                            <span class="text-4xl font-bold text-gray-800">Rp 2,9jt</span>
+                            <span class="text-gray-600 ml-2">/bulan</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Analitik Dasar</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>1 Dashboard</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Hingga 10.000 data points</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Dukungan Email</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gray-100 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-200 transition duration-300">
+                        Mulai Sekarang
+                    </button>
+                </div>
+                
+                <div class="bg-white border-2 border-purple-500 rounded-xl p-8 relative shadow-lg">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-purple-500 text-white px-4 py-1 rounded-full text-sm font-semibold">
+                        Populer
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Professional</h3>
+                        <div class="flex justify-center items-baseline">
+                            <span class="text-4xl font-bold text-gray-800">Rp 7,9jt</span>
+                            <span class="text-gray-600 ml-2">/bulan</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Analitik Lanjutan</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>5 Dashboard</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Hingga 100.000 data points</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Otomasi Proses</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Dukungan Prioritas</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition duration-300">
+                        Mulai Sekarang
+                    </button>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-8 hover:border-purple-500 transition duration-300">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Enterprise</h3>
+                        <div class="flex justify-center items-baseline">
+                            <span class="text-4xl font-bold text-gray-800">Rp 19,9jt</span>
+                            <span class="text-gray-600 ml-2">/bulan</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Semua Fitur Professional</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Dashboard Tidak Terbatas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Data Points Tidak Terbatas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Integrasi Kustom</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Dukungan 24/7</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gray-100 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-200 transition duration-300">
+                        Hubungi Penjualan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-sm p-8">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Demo Langsung Tanpa Biaya</h2>
+                    <p class="text-gray-600">Masukkan informasi Anda pada formulir berikut. Kami akan menghubungi Anda untuk mengatur demo produk secara gratis.</p>
+                </div>
+                
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="full-name" class="block text-gray-700 mb-2">Nama Lengkap</label>
+                        <input type="text" id="full-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Masukkan nama lengkap">
+                    </div>
+                    <div>
+                        <label for="company" class="block text-gray-700 mb-2">Perusahaan</label>
+                        <input type="text" id="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Nama perusahaan">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-700 mb-2">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Alamat email">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-gray-700 mb-2">Telepon</label>
+                        <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Nomor telepon">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label for="message" class="block text-gray-700 mb-2">Pesan</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Tulis pesan Anda di sini"></textarea>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition duration-300">
+                            Jadwalkan Demo
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-xl"></i>
+                        </div>
+                        <span class="ml-2 text-xl font-bold">NexTech</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">Teknologi kecerdasan buatan yang dirancang untuk mempercepat inovasi, mengoptimalkan proses bisnis, dan menghadirkan keputusan yang lebih akurat. </p>
+
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Perusahaan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Tentang Kami</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Karir</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Partner</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>Jl. AI Teknologi No. 45, Jakarta</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span>+62 21 9876 5432</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>info@nextech.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 NexTech Solutions. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle Mobile Menu
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling untuk anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Tutup mobile menu jika terbuka
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
